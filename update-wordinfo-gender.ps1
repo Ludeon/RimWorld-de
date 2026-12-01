@@ -28,6 +28,7 @@ $Folders = @(
   "DefInjected\PsychicRitualRoleDef"
   "DefInjected\MapGeneratorDef"
   "DefInjected\PlanetLayerDef"
+  "DefInjected\WeatherDef"
 )
 
 # Regex pattern to find the words

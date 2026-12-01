@@ -12,14 +12,15 @@
     <li>threatDescription->(*Threat)[hivesCount] insect hives(/Threat) will burrow up from underground.</li>
   -->
   <Util_Infestation.questDescriptionRules.rulesStrings>
-    <li>threatDescription->sich (*Threat)eine Plage von [hivesCount] Insektenkolonien(/Threat) nach oben graben.</li>
+    <li>threatDescription(hivesCount==1)->sich (*Threat)[hivesCount] Insektenkolonie(/Threat) aus dem Untergrund nach oben gräbt.</li>
+    <li>threatDescription(hivesCount!=1)->sich (*Threat)[hivesCount] Insektenkolonien(/Threat) aus dem Untergrund nach oben graben.</li>
   </Util_Infestation.questDescriptionRules.rulesStrings>
   
   <!-- EN:
     <li>threatDescription->a pack of (*Threat)[animalCount] manhunting [animalKind_labelPlural](/Threat) will arrive.</li>
   -->
   <Util_ManhunterPack.questDescriptionRules.rulesStrings>
-    <li>threatDescription->ein Rudel in der Nähe auftauchen, das (*Threat)[animalCount] menschenjagende [animalKind_labelPlural](/Threat) umfasst.</li>
+    <li>threatDescription->(*Threat)[animalCount] menschenjagende [animalKind_labelPlural](/Threat) eintreffen.</li>
   </Util_ManhunterPack.questDescriptionRules.rulesStrings>
   
   <!-- EN:
@@ -28,9 +29,9 @@
     <li>defaultSiteAppearedLetterLabel->Site appeared: [site_label]</li>
   -->
   <Util_SpawnSiteThreat.questDescriptionRules.rulesStrings>
-    <li>threatDescription->ein neues Lager in der Nähe erscheinen, wo [allSitePartsDescriptions] Die Bedrohung bleibt so lange bestehen, bis du das Lager zerstört hast.</li>
-    <li>defaultSiteAppearedLetterText->Ein neues Lager ist in der Nähe erschienen.\n\nEs ist bekannt, dass dort [allSitePartsDescriptions]</li>
-    <li>defaultSiteAppearedLetterLabel->Lager erschienen: [site_label]</li>
+    <li>threatDescription->ein neues Gebiet in der Nähe erscheint. Voraussichtlich gibt es dort [allSitePartsDescriptions] Die feindlichen Aktivitäten halten an, bis du einen Trupp dorthin schickst, um dem ein Ende zu setzen.</li>
+    <li>defaultSiteAppearedLetterText->Ein neues Gebiet ist in der Nähe erschienen.\n\nEs gibt dort [allSitePartsDescriptions]</li>
+    <li>defaultSiteAppearedLetterLabel->Gebiet erschienen: [site_label]</li>
   </Util_SpawnSiteThreat.questDescriptionRules.rulesStrings>
   
 </LanguageData>
