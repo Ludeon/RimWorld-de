@@ -695,9 +695,9 @@
   <MessageIdeoOpposedWorkTypeSelected>Warnung: {0_nameDef}'s Glaube widerspricht der Arbeit '{1}'. {0_pronoun} würde dadurch schlechte Laune bekommen.</MessageIdeoOpposedWorkTypeSelected>
 
   <!-- EN: {0} is no longer assigned to {1_nameDef}. -->
-  <MessageBedLostAssignment>{0} ist nicht länger für {1_nameDef} reserviert.</MessageBedLostAssignment>
+  <MessageBedLostAssignment>{0} ist nicht länger für {replace: {1_nameDef}; "der {1_labelShort}"-"den {lookup: {1_labelShort}; decline; 7}"; "die {1_labelShort}"-"die {lookup: {1_labelShort}; decline; 7}"; "das {1_labelShort}"-"das {lookup: {1_labelShort}; decline; 7}"} reserviert.</MessageBedLostAssignment>
   <!-- EN: {0} assigned to {1_nameDef} was destroyed. -->
-  <MessageBedDestroyed>{0}, {0_gender ? der : die : das} für {1_nameDef} reserviert war, wurde zerstört.</MessageBedDestroyed>
+  <MessageBedDestroyed>{0}, {0_gender ? der : die : das} für {replace: {1_nameDef}; "der {1_labelShort}"-"den {lookup: {1_labelShort}; decline; 7}"; "die {1_labelShort}"-"die {lookup: {1_labelShort}; decline; 7}"; "das {1_labelShort}"-"das {lookup: {1_labelShort}; decline; 7}"} reserviert war, wurde zerstört.</MessageBedDestroyed>
 
   <!-- Lord jobs -->
   <!-- EN: You need {0_indefinite}. -->
